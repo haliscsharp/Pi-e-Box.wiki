@@ -1,14 +1,14 @@
-#Pi(e) Box
+# Pi(e) Box
 
-##Az ötlet
+## Az ötlet
 A feladat kihírdetésekor egyből megkezdtük az ötletelést, hogy mit is kellene csinálni. Végül egy olyan doboz elkészítésére
 esett a választás, amit kicsit különlegesebb módszerrel lehet kinyitni. Nem akartunk előre elkészített dobozt venni, inkább
 egyedileg akartuk összerakni, hogy mindennek meglegyen a helye és a kinézete se legyen teljesen "gyári".
 
-##A tervezés folyamata
+## A tervezés folyamata
 Első lépésként el kellett döntenünk, hogy milyen formátumban szeretnénk megvalósítani a projektet, illetve, hogy milyen
 eszközök segítségével.
-###Hardveres elemek
+### Hardveres elemek
 Mindenképpen Raspberry Pi segítségével akartuk megvalósítani a komponensek kezelését, mivel nagyon jó tanulási lehetőséget
 biztosított. Több új terminalos parancsot is sikerült megtanulnunk a folyamat során, valamint nagyon kényelmes és hasznos volt,
 hogy közveztlenül a Raspberryn lehetett a python nyelven megírt kódot szerkeszteni, futtatni, feltölteni.
