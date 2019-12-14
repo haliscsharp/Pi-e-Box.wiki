@@ -1,1 +1,8 @@
-Welcome to the Pi-e-Box wiki!
+# Üdvözlünk a Pi(e) Box Git Wiki oldalán!
+
+Ez a projekt a Széchenyi István Egyetem GKNM_INTM020 Mikroelektromechanikai rendszerek kurzusára készült.
+A fejlesztői és felhasználói dokumentációk a Wiki oldalai között fellelhetők.
+![Box image](Simple_Box_01)
+
+Üdvözlettel:
+AD and Halis
