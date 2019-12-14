@@ -48,10 +48,13 @@ A program elindulása, valamint inicializálása után 1 másodpercre felvillan 
   - Ha a speciálisan beállított kilépő kártya, akkor a program futása megáll(fejlesztői szempontból hasznos, nem kell a folyamatokat leállítani ha meg akarjuk állítani a programot bekapcsolás után).
   - Ha a Joker kártya, akkor a doboz azonnal kinyílik.
   - Ha rossz kártya, akkor 2 másodpercig pirosra vált a LED és újra vár a megfelelő eszközre.
-  - Ha megfelelő kártya akkor zöld színre vált a led addig, amíg inicializálódik a 2 faktoros azonosítás. Az inicializálás után a program 25 másodpercig várja az emailt, a Google Authenticator alkalmazásban megjelenő jelszóval a tárgy mezőben. Ha időben megérkezik, akkor 3 másodpercre kinyílik a doboz, valamint utána elküld egy emailt az előre beállított email címre, az RFID eszköz azonosítójával.
+  - Ha megfelelő kártya akkor zöld színre vált a led addig, amíg inicializálódik a 2 faktoros azonosítás. Az inicializálás után a program 25 másodpercig várja az emailt, a Google Authenticator alkalmazásban megjelenő jelszóval a tárgy mezőben. Ha időben megérkezik, akkor 3 másodpercre nyitott állapotba kerül a retesz amely idő alatt kinyitható a doboz, valamint utána elküld egy emailt az előre beállított email címre, az RFID eszköz azonosítójával.
   - Bezáráskor elég odaérinteni egy megfelelő eszközt, vagy Joker kártyát és 3 másodperc áll rendelkezésünkre lehajtani a doboz fedelét.
 
 
 5. A követelményeknek megfelelően bizonyos adatokat is tárol az doboz. Ennek első lépéseként a createDatabase.py program készít egy adatbázist és bele egy táblát az sqlite3 modul segítségével. A korábban már részletezett authenticate.py programban minden egyes kinyitáskor írás történik az adatbázisba arról, hogy a doboz mikor, milyen ID-vel rendelkező kártya segítségével, illetve mennyi időre volt nyitva. Ezt követően a readDatabase.py közreműködésével lehetőségünk van lekérdezni az adatbázisban lévő adatokat és ezeket a terminal felületére kiírni.
 `cur.execute('INSERT INTO BoxOpenings (CardID, Time, OpenInterval) VALUES (?, ?, ?)',
 				            (nfcId, openTime, 0))`
+
+## Összegzés
+A tárgy és a projekt összességében nagyon hasznos volt. Rengeteg dolgot sikerült megtanulnunk a mikroelektromechanikai rendszerekről, a pyhton programozási nyelvről, valamint a linuxos környezetben történő fejlesztésről. Sikerült továbbá több GitHub-bal kapcsolatos ismeretet is, melyek a későbbi munkahelyeinken sokat segíthetnek az együttműködést igénylő feladatokban. Reméljük, hogy a projekt másokat is ösztönöz majd, hogy megvalósítsák elképzeléseik és elérjék amit el szeretnének érni.
