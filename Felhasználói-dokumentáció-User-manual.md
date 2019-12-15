@@ -26,6 +26,7 @@ Amennyiben a felhasználó maga szeretné elkészíteni a projektet a Fejlesztő
 - Ellenállások
 - LED izzó
 - RFID-RC522 modul
+
 A szoftveres beállításhoz szükséges a Git repository letöltése, mely a `https://github.com/haliscsharp/Pi-e-Box` oldalon böngészőből is letölthető, vagy használhatja a `git clone https://github.com/haliscsharp/Pi-e-Box` parancsot a saját Terminal alkalmazásában.
 1. A pyotp_getkey.py fájl lefuttatásával legenerálhat egy kulcsot, melyet később használhat
 2. Az 1. pontban legenerált kulcsot helyezze a pyotp_create.py fájl megfelelő helyére az első zárójelpárban lévő kód helyére
