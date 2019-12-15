@@ -6,9 +6,9 @@ Az általunk készített doboz jelen állapotában plug and play módon működi
 2. Várjon 1-2 percet az eszköz elindulására. A program indulását a doboz elején található LED jelzi, mely 1 másodpercig piros 1 másodpercig zöld színben ég
 3. Érintse a megfelelő kártyát a doboz RFID logóval ellátott részéhez
 4. Amennyiben olyan kártyát érintett a dobozhoz, ami igényli a 2 faktoros azonosítást, szükség van a Google Authenticator alkalmazásra melyet a Google Play(Android) vagy App Store(iOS) segítségével telepíthet
-5. *A Google Authenticator alkalmazásban hozzá kell adnia egy új eszközt, manuális bemenettel.
-  - Itt a Fiók mezőbe az `adauthentication@gmail.com` címet kell megadni
-  - A Kulcs mezőbe pedig a `UAFXHLEV3PJH3BUG` kulcsot kell megadni(ez egyedi projekt esetén a pyotp_getkey.py programban legenerált kódot kell használni, mely látható az authenticate.py programkódban is)*
+5. *A Google Authenticator alkalmazásban hozzá kell adnia egy új eszközt, manuális bemenettel.*
+  - *Itt a Fiók mezőbe az `adauthentication@gmail.com` címet kell megadni*
+  - *A Kulcs mezőbe pedig a `UAFXHLEV3PJH3BUG` kulcsot kell megadni(ez egyedi projekt esetén a pyotp_getkey.py programban legenerált kódot kell használni, mely látható az authenticate.py programkódban is)*
 6. Az sikeres 2 faktoros azonosításhoz szükség van arra, hogy a kártya dobozhoz való érintése után a Google Authenticator alkalmazásban látható kódot elküldjük az `adauthentication@gmail.com` címre, úgy, hogy a kód az email **tárgy** mezőjében legyen
 7. Amennyiben ez a kód lejárása előtt sikerül, a doboz kinyílik
 8. A bezáráshoz érintse ismét a kártyát a doboz RFID logóval ellátott részéhez
