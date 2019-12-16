@@ -24,7 +24,7 @@ A nyitás/zárás folyamat állapotát egy LED jelzi. A 2 színű(bicolor) LED a
 Az azonosítás hardveres részét egy RC522-es NFC modul végzi, ami képes többféle RFID eszköz leolvasására is köztük különböző kártyák, kulcstartók, illetve okostelefonok. Annak érdekében, hogy a felhasználó pontosan tudja hova kell érinteni az azonosító eszközét a dobzoz elejébe bele lett égetve egy RFID logó.
 ![Box rfid](Opened_Box_01_01.jpg)
 Az eszközök és a közöttük lévő pontosan meghatározott összeköttetések az alábbi ábrán láthatók:
-![Box circuit](Schematics.png)
+![Box circuit](Schematics_2.png)
 ### Szoftveres elemek
 A teljes projekt szoftveres központjában a Raspberryre telepített Raspbian operációs rendszer áll, ami lehetővé tette, hogy csak a Raspberryt használva el tudjunk látni minden szoftveres feladatot.
 Programozási nyelv terén választásunk a Python nyelvre esett, mivel nagyon jól olvasható, érthető szintaktikájú nyelvről van szó, illetve az általunk használt eszközök ezen nyelv segítségével használhatók legkönnyebben.
