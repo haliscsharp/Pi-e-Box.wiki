@@ -35,7 +35,7 @@ A szoftveres beállításhoz szükséges a Git repository letöltése, mely a `h
   - A `PASSWORD` változó értékét változtassa meg a korábban megadott email cím jelszavára
   - Az `nfcId` változó vizsgálatainál változtassa meg az értéket azoknak az eszközöknek az azonosítóira melyet használni szeretne
   - Az `authPassword` változó értékének beállításánál használja a korábban már a pyotp_create.py programban használt kulcsot a következő formában: `authPassword=pyotp.TOTP("UAFXHLEV3PJH3BUG").now()`
-  - Az msg változó értékénél helyezze be megfelelő helyre a saját email címét amire szeretne értesítést kapni a doboz kinyitásáról
+  - Az smtpserver.sendmail opciónál helyezze be megfelelő helyre a saját email címét amire szeretne értesítést kapni a doboz kinyitásáról
 4. További lehetőségként a createDatabase.py fájl lehetővé teszi adatbázis készítését, melybe az authenticate.py fájlban lévő kód sorai között lévő utasítások írni fognak. a readDatabase.py fájl segítségével Terminal alkalmazásában megjelenítheti pontosan mikor, melyik azonosítójú eszközzel és mennyi időre volt kinyitva a doboz
 
 A doboz használatához vagy elkészítéséhez sok sikert és jó szórakozást kívánunk!
